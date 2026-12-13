@@ -178,8 +178,8 @@ Fixado para **todos os trials**, para que os tratamentos sejam comparáveis dent
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/marcosffp/Lab02.git
-cd Lab02
+git clone https://github.com/marcosffp/ia-vs-codificacao-manual-katas.git
+cd ia-vs-codificacao-manual-katas
 
 # 2. Criar e ativar um ambiente virtual
 python3 -m venv .venv
