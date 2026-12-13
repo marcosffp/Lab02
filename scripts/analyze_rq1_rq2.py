@@ -1,6 +1,6 @@
 """
 Análise estatística de RQ1 (tempo) e RQ2 (defeitos) e geração do relatório markdown.
-Uso: python3 analyze_rq1_rq2.py
+Uso: python3 -m scripts.analyze_rq1_rq2
 """
 
 from pathlib import Path

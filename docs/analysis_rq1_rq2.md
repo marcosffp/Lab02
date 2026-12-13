@@ -1,6 +1,6 @@
 # Análise Estatística — RQ1 e RQ2 — Lab02
 
-Gerado por `python analyze_rq1_rq2.py` a partir de `data/trials.csv` (Issue #15).
+Gerado por `python -m scripts.analyze_rq1_rq2` a partir de `data/trials.csv` (Issue #15).
 
 **Método:** mediana e IQR por tratamento; quartis por `statistics.quantiles(method="inclusive")` (interpolação linear, igual ao padrão do numpy/pandas). Teste confirmatório: Wilcoxon signed-rank pareado por participante (um valor com IA contra um sem IA de cada integrante: a mediana dos tempos na RQ1 e a média dos trials na RQ2), unilateral porque as H1 são direcionais, com α = 0,05. W é a soma dos postos das diferenças positivas (com IA − sem IA), a estatística retornada pelo scipy no teste unilateral.
 

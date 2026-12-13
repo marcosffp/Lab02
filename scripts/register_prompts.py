@@ -1,6 +1,6 @@
 """
 Script interativo para registrar os dados de prompts ao final de cada trial.
-Uso: python3 register_prompts.py
+Uso: python3 -m scripts.register_prompts
 """
 
 from experiment.collection.prompt_registry import PromptRegistry

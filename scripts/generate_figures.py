@@ -1,6 +1,6 @@
 """
 Figuras do relatório final (RQ1, RQ2, RQ3) — Issues #17/#21.
-Uso: python3 generate_figures.py
+Uso: python3 -m scripts.generate_figures
 """
 
 from pathlib import Path

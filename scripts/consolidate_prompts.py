@@ -1,6 +1,6 @@
 """
 Consolida os dados de prompts de todos os participantes e gera relatório markdown.
-Uso: python3 consolidate_prompts.py
+Uso: python3 -m scripts.consolidate_prompts
 """
 
 from pathlib import Path

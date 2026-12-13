@@ -200,7 +200,7 @@ def generate_markdown(results: MiPromptsResults) -> str:
         "| `prompt_correlations.csv` | ρ de Spearman entre o nº de prompts e CC, MI harmonizado e LOC |",
         "",
         "Figuras: `docs/figures/bonus_mi_componentes.png` e `docs/figures/bonus_prompts_qualidade.png` "
-        "(`python generate_figures.py`).",
+        "(`python -m scripts.generate_figures`).",
         "",
     ]
     return "\n".join(lines)

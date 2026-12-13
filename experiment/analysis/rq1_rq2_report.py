@@ -332,7 +332,7 @@ def generate_markdown(rq1: Rq1Analysis, rq2: Rq2Analysis) -> str:
     lines = [
         "# Análise Estatística — RQ1 e RQ2 — Lab02",
         "",
-        "Gerado por `python analyze_rq1_rq2.py` a partir de `data/trials.csv` (Issue #15).",
+        "Gerado por `python -m scripts.analyze_rq1_rq2` a partir de `data/trials.csv` (Issue #15).",
         "",
         "**Método:** mediana e IQR por tratamento; quartis por "
         "`statistics.quantiles(method=\"inclusive\")` (interpolação linear, igual ao padrão do "

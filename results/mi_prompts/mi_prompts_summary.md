@@ -78,4 +78,4 @@ Correlação de Spearman entre o nº de prompts e cada métrica, nos 9 trials co
 | `prompts_quality.csv` | Trials com IA: nº de prompts, percepção de produtividade, CC, MI harmonizado e LOC |
 | `prompt_correlations.csv` | ρ de Spearman entre o nº de prompts e CC, MI harmonizado e LOC |
 
-Figuras: `docs/figures/bonus_mi_componentes.png` e `docs/figures/bonus_prompts_qualidade.png` (`python generate_figures.py`).
+Figuras: `docs/figures/bonus_mi_componentes.png` e `docs/figures/bonus_prompts_qualidade.png` (`python -m scripts.generate_figures`).
