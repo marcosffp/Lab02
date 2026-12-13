@@ -125,7 +125,7 @@ Figuras do relatório (todas geradas por [`scripts/generate_figures.py`](scripts
 ## 🗂️ Estrutura do repositório
 
 ```
-Lab02/
+ai-assistants-vs-manual-coding-experiment/
 ├── assets/                  # banners do README
 ├── data/                    # dados brutos (somente leitura para as análises)
 │   ├── trials.csv           #   tempo e testes por trial
