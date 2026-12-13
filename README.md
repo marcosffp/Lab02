@@ -1,6 +1,6 @@
 <img width="1600" style="height:auto; border-radius: 12px;" alt="banner" src="assets/banner.png" />
 
-# 🤖 Lab02 — Assistentes de IA vs. Codificação Manual
+# 🤖 Assistentes de IA vs. Codificação Manual
 
 > Experimento controlado *crossover within-subject* que compara a resolução de katas de programação em Python **com** e **sem** assistente de IA generativa, medindo tempo até os testes passarem (RQ1), defeitos (RQ2) e estrutura do código produzido (RQ3).
 
@@ -178,8 +178,8 @@ Fixado para **todos os trials**, para que os tratamentos sejam comparáveis dent
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/marcosffp/ia-vs-codificacao-manual-katas.git
-cd ia-vs-codificacao-manual-katas
+git clone https://github.com/marcosffp/ai-assistants-vs-manual-coding-experiment.git
+cd ai-assistants-vs-manual-coding-experiment
 
 # 2. Criar e ativar um ambiente virtual
 python3 -m venv .venv
